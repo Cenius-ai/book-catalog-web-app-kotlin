@@ -89,7 +89,7 @@ _Full guide: [`USAGE.md`](USAGE.md)_
 
 ## Architecture
 
-A self-contained Kotlin/Ktor project (30 files): top-level directories include `gradle/`, `src/`. Dependency management and data seeding are both handled by `./install.sh` — run it once, then start the server. Full setup details: [`INSTALL.md`](INSTALL.md).
+A self-contained Kotlin/Ktor project (19 files): top-level directories include `gradle/`, `src/`. Dependency management and data seeding are both handled by `./install.sh` — run it once, then start the server. Full setup details: [`INSTALL.md`](INSTALL.md).
 
 ## FAQ
 
